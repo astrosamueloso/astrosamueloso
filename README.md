@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @samueloose aka Samueloso aka Samuel
+- 👋 Hi, I’m @astrosamueloso aka Samueloso aka Samuel
 - 👀 I’m interested in Physics, specially Astrophysics, Music, Informatics. 
 - 🌱 I’m currently learning Physics at University of Pisa.
 - 📫 How to reach me: samueloso.2000@gmail.com
