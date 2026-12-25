@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Urania</title>
+<meta name="claude:search" content="Pagina di presentazione di Urania, programma di elaborazione astrofotografica a nodi per Mac e Windows. Si scorre per vedere una foto delle Pleiadi svilupparsi passo dopo passo, si prova un grafo interattivo e si trovano requisiti e download della beta. Nera e indaco, in stile pagina prodotto Apple.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Urania è un programma di elaborazione astrofotografica a nodi, non distruttivo, per Mac e Windows.">
+<meta property="og:title" content="Urania">
+<meta property="og:description" content="Elaborazione astrofotografica a nodi, non distruttiva. Per Mac e Windows.">
+<meta property="og:image" content="img/anteprima.jpg">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" as="image" href="img/pleiadi.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav aria-label="Principale">
+  <a class="brand" href="#inizio"><img src="img/icona.webp" alt="" width="28" height="28">Urania</a>
+  <div class="links">
+    <a href="#nodi">Nodi</a>
+    <a href="#cielo">Cielo</a>
+    <a href="#procedure">Procedure</a>
+    <a href="#stacking">Stacking</a>
+  </div>
+  <a class="btn small" href="#scarica">Scarica la beta</a>
+</nav>
+
+<main>
+
+<section id="inizio" class="film" aria-label="Dalla foto grezza al risultato">
+  <div class="stage">
+    <div class="captions">
+      <div class="cap"><h2>Dalla camera arriva quasi solo buio.</h2><p>Un’immagine appena sommata è lineare. La luce delle nebulose c’è già, ma a occhio si vedono solo poche stelle.</p></div>
+      <div class="cap"><h2>Lo Schermo la rende leggibile.</h2><p>Lo stretch automatico cambia solo ciò che vedi, non i dati. Compaiono le nebulose, e anche il chiarore arancione ai bordi.</p></div>
+      <div class="cap"><h2>Via il gradiente.</h2><p>Urania stima il fondo del cielo e lo sottrae: spariscono inquinamento luminoso, Luna e vignettatura residua.</p></div>
+      <div class="cap"><h2>Il colore lo decidono le stelle.</h2><p>La calibrazione fotometrica confronta le stelle della foto con i loro spettri nel catalogo Gaia. Così il bianco è bianco, e il blu delle Pleiadi viene da sé.</p></div>
+      <div class="cap"><h2>Ed ecco le Pleiadi.</h2><p>Stretch, curve e contrasto locale portano fuori i filamenti. Ogni nodo resta lì, pronto a essere cambiato.</p></div>
+    </div>
+    <div class="app">
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i><b>Pleiadi</b></div>
+      <div class="screen">
+        <img src="img/pleiadi.webp" alt="Le Pleiadi elaborate: stelle azzurre avvolte da nebulose blu filamentose" width="1750" height="1245">
+        <img class="lay" src="img/1-lineare.webp" alt="">
+        <img class="lay" src="img/2-stf.webp" alt="">
+        <img class="lay" src="img/3-gradiente.webp" alt="">
+        <img class="lay" src="img/4-colore.webp" alt="">
+        <img class="lay" src="img/pleiadi.webp" alt="">
+        <span class="tag">Schermo 1</span><span class="tag stf">STF</span>
+      </div>
+      <div class="canvas"><div class="board"></div></div>
+    </div>
+    <header class="hero">
+      <h1>Urania</h1>
+      <div>
+        <p>Elaborazione astrofotografica a nodi. Sviluppi le tue foto del cielo un passaggio alla volta, e nessun passaggio è definitivo.</p>
+        <p class="acts"><a class="btn" href="#scarica">Scarica la beta</a><span>Per Mac e Windows</span></p>
+      </div>
+    </header>
+  </div>
+</section>
+
+<section id="nodi" class="indigo">
+  <div class="wrap">
+    <div class="head">
+      <h2>Cambia idea quando vuoi.</h2>
+      <p>I file originali non vengono mai toccati: Urania salva la ricetta. Quando modifichi un nodo si ricalcola solo quello che viene dopo, il resto è già pronto in cache. Tocca un nodo per provare.</p>
+    </div>
+    <div class="try"><div class="board" id="graph"></div></div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
+</section>
+
+<section id="cielo" class="sky">
+  <div class="photo"><svg viewBox="0 0 1750 1245" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Le Pleiadi con griglia di coordinate e nomi delle stelle principali">
+    <image href="img/pleiadi.webp" width="1750" height="1245"/>
+    <g id="grid"></g><g id="names"></g>
+  </svg></div>
+  <div class="wrap">
+    <h2>Sa dove hai puntato.</h2>
+    <p>Il plate solving riconosce le stelle della foto e ne ricava coordinate, scala e rotazione. Da lì arrivano la griglia, i nomi degli oggetti e la calibrazione del colore. Funziona anche senza internet, con il catalogo installato.</p>
+    <dl><div><dt>Centro</dt><dd>3h 47m, +24° 06′</dd></div><div><dt>Campo</dt><dd>1,2° × 0,9°</dd></div></dl>
+  </div>
+</section>
+
+<section id="procedure" class="light">
+  <div class="wrap">
+    <div class="head">
+      <h2>Prima scegli cosa fare. Poi chi lo fa.</h2>
+      <p>In Urania un nodo è una procedura, non un programma. Il motore si sceglie da un menu e si può cambiare in qualsiasi momento: ognuno ricorda le sue regolazioni.</p>
+    </div>
+    <ul class="procs" id="procs"></ul>
+    <p class="note">I motori diversi da Urania sono programmi dei rispettivi autori, da installare a parte. Alcuni richiedono una licenza a pagamento.</p>
+    <h3>Tutto il resto è già dentro Urania</h3>
+    <p class="more" id="more"></p>
+  </div>
+</section>
+
+<section id="stacking" class="stack">
+  <div class="stage">
+    <canvas id="frames" aria-hidden="true"></canvas>
+    <div class="text">
+      <h2>613 scatti, una sola immagine.</h2>
+      <p>Urania calibra, allinea e somma i tuoi scatti con il suo motore. Satelliti, aerei e raggi cosmici vengono scartati lungo la strada.</p>
+    </div>
+    <dl><div><dt>di esposizione, in 7 notti</dt><dd>30 h 39 min</dd></div><div><dt>per allineare 613 scatti</dt><dd>7 s</dd></div><div><dt>per sommarli</dt><dd>5 min</dd></div></dl>
+    <p class="note">Tempi misurati su un Mac mini con 16 GB di memoria, scatti da 3 minuti sulle Pleiadi.</p>
+  </div>
+</section>
+
+<section id="scarica" class="indigo get">
+  <div class="wrap">
+    <img src="img/icona.webp" alt="Icona di Urania" width="220" height="220">
+    <h2>Prova Urania.</h2>
+    <p>La beta è su invito. Se hai un codice tester, scarica la versione per il tuo computer e inseriscilo al primo avvio.</p>
+    <a class="btn" href="https://urania-licenze.astrosamueloso.workers.dev/">Vai al download</a>
+    <div class="os">
+      <div><h3>Mac</h3><p>macOS 26 o successivo, Apple Silicon (M1 o più recente). Interfaccia SwiftUI con Liquid Glass.</p></div>
+      <div><h3>Windows</h3><p>Windows 11, oppure Windows 10 dalla versione 2004. Per processori x64 e ARM64. Interfaccia WinUI 3.</p></div>
+      <div><h3>File</h3><p>Legge FITS, TIFF e PNG. Esporta in FITS, TIFF a 16 bit e PNG.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Foto delle Pleiadi di Samuel, con ritocco finale in Pixelmator Pro. I passaggi intermedi sono immagini prodotte da Urania; finestre e nodi in questa pagina sono ridisegnati.</p>
+    <p>Mac e macOS sono marchi di Apple Inc. Windows è un marchio di Microsoft. Gli altri nomi appartengono ai rispettivi proprietari.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
